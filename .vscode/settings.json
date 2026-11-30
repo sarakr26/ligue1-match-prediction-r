@@ -1,0 +1,11 @@
+{
+  "r.rterm.windows": "C:\\Program Files\\R\\R-4.6.2\\bin\\R.exe",
+  "r.rpath.windows": "C:\\Program Files\\R\\R-4.6.2\\bin\\R.exe",
+  "terminal.integrated.env.windows": {
+    "PATH": "C:\\Program Files\\R\\R-4.6.2\\bin;${env:PATH}",
+    "LC_ALL": null,
+    "LC_CTYPE": null,
+    "LANG": null
+  },
+  "jupyter.notebookFileRoot": "${workspaceFolder}"
+}

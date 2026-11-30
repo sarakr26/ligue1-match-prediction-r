@@ -1,0 +1,22 @@
+# Sessions, caches et secrets
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.ipynb_checkpoints/
+__pycache__/
+.env
+.env.*
+.Renviron
+*.log
+*.pem
+*.key
+# Donnees locales : redistribution non clarifiee
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*.csv
+# Environnement renv local
+renv/library/
+renv/staging/
+# Sauvegarde integrale du notebook avec ses sorties historiques
+setup/backups/
