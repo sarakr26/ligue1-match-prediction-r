@@ -20,3 +20,6 @@ renv/library/
 renv/staging/
 # Sauvegarde integrale du notebook avec ses sorties historiques
 setup/backups/
+
+# Extraits individuels des matchs : conserver localement
+results/feature_history_examples.csv

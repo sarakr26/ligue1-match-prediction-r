@@ -1,0 +1,47 @@
+Fichier,Type
+results/eda_controle_snapshot.csv,CSV
+results/eda_types_variables.csv,CSV
+results/eda_effectifs_saisons.csv,CSV
+results/eda_buts_indicateurs.csv,CSV
+results/eda_buts_distribution.csv,CSV
+results/eda_buts_selon_lieu.csv,CSV
+results/eda_buts_saisons.csv,CSV
+results/eda_attaque_equipes.csv,CSV
+results/eda_eligibilite_equipes.csv,CSV
+results/eda_attaque_top10.csv,CSV
+results/eda_attaque_tirs_top10.csv,CSV
+results/eda_defense_equipes.csv,CSV
+results/eda_defense_top10.csv,CSV
+results/eda_profils_attaque_defense.csv,CSV
+results/eda_profils_legende.csv,CSV
+results/eda_resultats_globaux.csv,CSV
+results/eda_avantage_terrain_saisons.csv,CSV
+results/eda_stats_resultat_totaux.csv,CSV
+results/eda_stats_resultat_lieu.csv,CSV
+results/eda_divisions_zero_tirs.csv,CSV
+results/eda_tirs_boxplots_quantiles.csv,CSV
+results/eda_cartons_distribution.csv,CSV
+results/eda_correlations_pearson.csv,CSV
+results/eda_correlations_spearman.csv,CSV
+results/eda_correlations_paires.csv,CSV
+results/eda_correlations_positives_top5.csv,CSV
+results/eda_correlations_negatives_top5.csv,CSV
+results/eda_evolution_temporelle.csv,CSV
+results/eda_tirs_cadres_saisons_lieu.csv,CSV
+results/eda_verifications_finales.csv,CSV
+results/eda_manifest_exports.csv,CSV
+figures/eda_buts_distribution.png,PNG 300 dpi
+figures/eda_buts_domicile_exterieur.png,PNG 300 dpi
+figures/eda_buts_evolution_saisons.png,PNG 300 dpi
+figures/eda_attaque_top10.png,PNG 300 dpi
+figures/eda_attaque_tirs.png,PNG 300 dpi
+figures/eda_defense_top10.png,PNG 300 dpi
+figures/eda_profils_attaque_defense.png,PNG 300 dpi
+figures/eda_avantage_terrain_victoires.png,PNG 300 dpi
+figures/eda_tirs_boxplots.png,PNG 300 dpi
+figures/eda_corners_resultat.png,PNG 300 dpi
+figures/eda_cartons_distribution.png,PNG 300 dpi
+figures/eda_correlations_pearson.png,PNG 300 dpi
+figures/eda_evolution_resultats.png,PNG 300 dpi
+figures/eda_evolution_tirs_cadres.png,PNG 300 dpi
+results/eda_synthese.md,Markdown

@@ -1,0 +1,13 @@
+FTR,Lieu,Mesure,Matchs,Minimum,Q1,Mediane,Q3,Maximum
+H,Domicile,Tirs,1528,2,11,14,17,41
+H,Domicile,Tirs cadrés,1528,1,4,6,7,15
+H,Extérieur,Tirs,1528,0,7,10,13,29
+H,Extérieur,Tirs cadrés,1528,0,2,3,4,11
+D,Domicile,Tirs,877,2,10,12,16,32
+D,Domicile,Tirs cadrés,877,0,3,4,5,13
+D,Extérieur,Tirs,877,0,8,11,13,27
+D,Extérieur,Tirs cadrés,877,0,2,3,5,11
+A,Domicile,Tirs,1071,2,9,12,15,37
+A,Domicile,Tirs cadrés,1071,0,2,3,5,14
+A,Extérieur,Tirs,1071,1,9,12,15,31
+A,Extérieur,Tirs cadrés,1071,1,3.5,5,7,15

@@ -1,0 +1,21 @@
+File,Note
+data/processed/dataset_matches.csv,Produit à l'étape 4 ; aucune source ni sortie EDA remplacée.
+results/feature_history_examples.csv,Produit à l'étape 4 ; aucune source ni sortie EDA remplacée.
+results/feature_form_examples.csv,Produit à l'étape 4 ; aucune source ni sortie EDA remplacée.
+results/feature_attack_defence_examples.csv,Produit à l'étape 4 ; aucune source ni sortie EDA remplacée.
+results/feature_venue_examples.csv,Produit à l'étape 4 ; aucune source ni sortie EDA remplacée.
+results/feature_elo_examples.csv,Produit à l'étape 4 ; aucune source ni sortie EDA remplacée.
+results/feature_elo_history_selected.csv,Produit à l'étape 4 ; aucune source ni sortie EDA remplacée.
+results/feature_elo_difference_distribution.csv,Produit à l'étape 4 ; aucune source ni sortie EDA remplacée.
+results/feature_comparison_examples.csv,Produit à l'étape 4 ; aucune source ni sortie EDA remplacée.
+results/feature_dictionary.csv,Produit à l'étape 4 ; aucune source ni sortie EDA remplacée.
+results/feature_predictors.csv,Produit à l'étape 4 ; aucune source ni sortie EDA remplacée.
+results/feature_quality.csv,Produit à l'étape 4 ; aucune source ni sortie EDA remplacée.
+results/feature_missing_by_season.csv,Produit à l'étape 4 ; aucune source ni sortie EDA remplacée.
+results/feature_missing_reasons.csv,Produit à l'étape 4 ; aucune source ni sortie EDA remplacée.
+results/feature_split_counts.csv,Produit à l'étape 4 ; aucune source ni sortie EDA remplacée.
+results/feature_validation.csv,Produit à l'étape 4 ; aucune source ni sortie EDA remplacée.
+figures/feature_elo_history.png,Produit à l'étape 4 ; aucune source ni sortie EDA remplacée.
+figures/feature_elo_difference.png,Produit à l'étape 4 ; aucune source ni sortie EDA remplacée.
+figures/feature_completeness.png,Produit à l'étape 4 ; aucune source ni sortie EDA remplacée.
+figures/feature_chronological_split.png,Produit à l'étape 4 ; aucune source ni sortie EDA remplacée.

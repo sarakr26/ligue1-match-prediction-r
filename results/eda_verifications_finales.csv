@@ -1,0 +1,13 @@
+Controle,Statut
+Dimensions et schéma,Réussi
+Parsing et types,Réussi
+Valeurs manquantes,Réussi
+Dates et saisons,Réussi
+Résultats cohérents avec les scores,Réussi
+Deux lignes descriptives par match,Réussi
+Conservation des buts marqués/encaissés,Réussi
+Proportions H/D/A totalisant 100 %,Réussi
+Moyennes par équipe pondérées correctement,Réussi
+Précision : divisions par zéro gérées,Réussi
+CSV source inchangé (MD5),Réussi
+Exports PNG et CSV présents,Réussi

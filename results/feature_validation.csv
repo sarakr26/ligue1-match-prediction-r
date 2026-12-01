@@ -1,0 +1,21 @@
+Control,Status,Details
+"Dimensions, schéma et conservation des rencontres",Réussi,Contrôle exécuté sans anomalie.
+Identifiants stables et sans collision,Réussi,Contrôle exécuté sans anomalie.
+"Deux lignes par match, buts et points cohérents",Réussi,Contrôle exécuté sans anomalie.
+Historique strictement antérieur et cinq derniers identifiants exacts,Réussi,Contrôle exécuté sans anomalie.
+"Fenêtres incomplètes conservées manquantes, sans suppression",Réussi,Contrôle exécuté sans anomalie.
+"Comptage des résultats, forme et bornes des taux",Réussi,Contrôle exécuté sans anomalie.
+Vérification indépendante des valeurs sur des matchs réels,Réussi,Contrôle exécuté sans anomalie.
+Continuité des historiques entre saisons et nouveaux clubs,Réussi,Contrôle exécuté sans anomalie.
+"Elo enregistré avant actualisation, formule et conservation",Réussi,Contrôle exécuté sans anomalie.
+Même date : Elo figé et aucun résultat contemporain utilisé,Réussi,Contrôle exécuté sans anomalie.
+Mutation du résultat courant : attributs courants et antérieurs inchangés,Réussi,Contrôle exécuté sans anomalie.
+Invariance au futur : troncature du calendrier,Réussi,Contrôle exécuté sans anomalie.
+Reproductibilité et invariance à l'ordre initial des lignes,Réussi,Contrôle exécuté sans anomalie.
+Différences entre équipes et absence de variables interdites,Réussi,Contrôle exécuté sans anomalie.
+Protocole chronologique exact et ensembles ordonnés,Réussi,Contrôle exécuté sans anomalie.
+Aucune imputation ni normalisation ; raisons des NA identifiées,Réussi,Contrôle exécuté sans anomalie.
+"Exemples réels : dates, effectifs et attribution des points",Réussi,Contrôle exécuté sans anomalie.
+Cas contrôlé : cinq matchs sans aucun tir,Réussi,Contrôle exécuté sans anomalie.
+Empreinte du CSV nettoyé inchangée,Réussi,Comparaison MD5 avant et après le calcul ; aucune écriture du CSV source.
+"Export CSV relu : schéma, valeurs et NA préservés",Réussi,"Import à types explicites, aucun problème de parsing, égalité numérique et masque des NA vérifiés."

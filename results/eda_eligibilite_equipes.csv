@@ -1,0 +1,33 @@
+Equipe,Matchs,Saisons,Eligible
+Paris FC,34,1,FALSE
+Bastia,37,1,FALSE
+Ajaccio,38,1,FALSE
+Nancy,38,1,FALSE
+Le Havre,102,3,TRUE
+Amiens,104,3,TRUE
+Nimes,104,3,TRUE
+Auxerre,106,3,TRUE
+Clermont,110,3,TRUE
+Caen,114,3,TRUE
+Guingamp,114,3,TRUE
+Troyes,114,3,TRUE
+Dijon,180,5,TRUE
+Lens,216,6,TRUE
+Bordeaux,218,6,TRUE
+Lorient,220,6,TRUE
+Brest,244,7,TRUE
+Metz,248,7,TRUE
+Reims,248,7,TRUE
+St Etienne,252,7,TRUE
+Toulouse,282,8,TRUE
+Strasbourg,319,9,TRUE
+Angers,324,9,TRUE
+Montpellier,324,9,TRUE
+Lyon,357,10,TRUE
+Paris SG,357,10,TRUE
+Lille,358,10,TRUE
+Marseille,358,10,TRUE
+Monaco,358,10,TRUE
+Nantes,358,10,TRUE
+Nice,358,10,TRUE
+Rennes,358,10,TRUE

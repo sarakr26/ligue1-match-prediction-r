@@ -1,0 +1,4 @@
+Date,HomeTeam,AwayTeam,Home_Avg_Goals_Scored_5,Away_Avg_Goals_Scored_5,Home_Avg_Shots_5,Away_Avg_Shots_5,Home_Avg_ShotsOnTarget_5,Away_Avg_ShotsOnTarget_5,Home_Shot_Accuracy_5,Away_Shot_Accuracy_5,Home_Avg_Goals_Conceded_5,Away_Avg_Goals_Conceded_5,Home_Clean_Sheet_Rate_5,Away_Clean_Sheet_Rate_5
+2016-10-28,Lille,Paris SG,1,1.4,14.8,11.6,4.6,4,0.3108108108108108,0.3448275862068966,1.4,0.6,0.2,0.6
+2023-08-11,Nice,Lille,1.6,1,16,12,7.2,4.2,0.45,0.35,1.2,0.8,0.2,0.2
+2024-08-16,Le Havre,Paris SG,1.4,2.4,12.4,15.6,4.8,5.2,0.3870967741935484,0.3333333333333333,1.6,1.6,0,0.2

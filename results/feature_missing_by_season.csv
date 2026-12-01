@@ -1,0 +1,11 @@
+Season,Dataset_Split,Matches,Rows_With_Missing,Missing_Cells,Home_General_Incomplete,Away_General_Incomplete,Home_Venue_Incomplete,Away_Venue_Incomplete
+2016-2017,Train,379,104,1500,50,50,100,100
+2017-2018,Train,380,29,251,7,8,15,15
+2018-2019,Train,380,19,170,4,6,10,10
+2019-2020,Train,279,10,85,3,2,5,5
+2020-2021,Train,380,10,85,2,3,5,5
+2021-2022,Train,380,10,85,2,3,5,5
+2022-2023,Train,380,20,170,4,6,10,10
+2023-2024,Validation,306,10,85,2,3,5,5
+2024-2025,Test,306,0,0,0,0,0,0
+2025-2026,Test,306,10,85,2,3,5,5

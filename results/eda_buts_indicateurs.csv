@@ -1,0 +1,11 @@
+Indicateur,Valeur,Unite
+Total des buts,9483,buts
+Buts moyens par match,2.7281357882623705,buts/match
+Buts moyens à domicile,1.5138089758342923,buts/match
+Buts moyens à l'extérieur,1.2143268124280782,buts/match
+Matchs sans but,244,matchs
+Proportion sans but,0.07019562715765247,"proportion [0,1]"
+Matchs avec au moins 3 buts,1800,matchs
+Proportion avec au moins 3 buts,0.5178365937859609,"proportion [0,1]"
+Médiane des buts par match,3,buts/match
+Maximum des buts par match,9,buts/match
