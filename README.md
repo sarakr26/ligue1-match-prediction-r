@@ -6,7 +6,7 @@ Projet universitaire de Master 2 Informatique Decisionnelle : etude comparative 
 Predire FTR (H : victoire domicile, D : nul, A : victoire exterieure) a partir des informations disponibles avant le match. Comparer baseline majoritaire, regression logistique multinomiale, KNN, CART, Random Forest et XGBoost. Elo sera une variable historique. Le clustering ne fait pas partie des objectifs.
 
 ## Etat reel
-Collecte, nettoyage initial et premiere exploration realises dans Google Colab. Snapshot local controle : **3 476 matchs, 17 variables, 10 saisons (2016-2017 a 2025-2026)**, aucune valeur manquante. EDA approfondie et Feature Engineering terminés et exécutés sous R. Le dataset prédictif contient **3 476 rencontres, 46 colonnes et 39 attributs candidats**. Les 20 contrôles de validation passent. Les classifications restent à développer ; aucun résultat de modèle n’est disponible.
+Collecte, nettoyage initial et premiere exploration realises dans Google Colab. Snapshot local controle : **3 476 matchs, 17 variables, 10 saisons (2016-2017 a 2025-2026)**, aucune valeur manquante. EDA approfondie et Feature Engineering terminés et exécutés sous R. Le dataset prédictif contient **3 476 rencontres, 46 colonnes et 39 attributs candidats**. Les 20 contrôles de validation passent. Les notebooks de classification, comparaison et prédiction ont été ajoutés avec leurs sorties enregistrées. Leur format et leur syntaxe R ont été vérifiés lors de la publication ; les modèles n’ont pas été réexécutés dans cet environnement.
 
 ## Source et droits des donnees
 Source : [Football-Data.co.uk, France](https://www.football-data.co.uk/francem.php).
@@ -18,10 +18,10 @@ Pour obtenir les donnees, telecharger manuellement F1.csv pour chaque saison sur
 ```text
 00_Dataset_Commun.ipynb           Collecte, nettoyage et premiere exploration existants
 01_Preprocessing.ipynb           EDA et Feature Engineering terminés
-02_Classification_Classique.ipynb Squelette R
-03_Classification_Avancee.ipynb  Squelette R
-04_Comparaison.ipynb             Squelette R
-05_Prediction.ipynb              Squelette R
+02_Classification_Classique_Generalisation.ipynb Notebook de modélisation fourni
+03_Classification_Avancee_Complement_Final.ipynb  Notebook de modélisation fourni
+04_Comparaison_Rapport_Visuels_Final.ipynb             Notebook de modélisation fourni
+05_Prediction_Final.ipynb              Notebook de modélisation fourni
 data/raw/                       Sources locales non versionnees
 data/processed/clean_matches.csv Snapshot local non versionne
 data/processed/dataset_matches.csv Dataset prédictif local non versionné
@@ -88,4 +88,10 @@ Ce diagnostic exécute 18 contrôles de calcul. Le notebook ajoute les contrôle
 
 Le découpage est fixe : **2 558 train**, **306 validation**, **612 test**. Les 222 matchs ayant au moins un attribut manquant sont conservés. Aucune imputation, normalisation ou sélection apprise n'est effectuée à cette étape. Ajuster ces traitements sur le train seulement dans les futurs pipelines ; choisir les hyperparamètres avec le train et la validation.
 
-Consulter `results/feature_dictionary.csv`, `results/feature_predictors.csv`, `results/feature_quality.csv` et `results/feature_validation.csv`. Les 18 graphiques EDA et Feature Engineering sont disponibles en PNG haute résolution dans `figures/`. Aucune classification n'est encore entraînée.
+Consulter `results/feature_dictionary.csv`, `results/feature_predictors.csv`, `results/feature_quality.csv` et `results/feature_validation.csv`. Les 18 graphiques EDA et Feature Engineering sont disponibles en PNG haute résolution dans `figures/`. Les calculs de Feature Engineering restent validés ; les nouvelles étapes de classification sont décrites ci-dessous.
+
+
+## Nouvelle version des notebooks de modélisation
+Les fichiers 02 à 05 remplacent les anciens squelettes et contiennent les travaux et sorties fournis : classification classique, complément Random Forest/XGBoost, comparaison finale et prédiction avant match. `figures.zip` archive les 18 figures EDA et Feature Engineering déjà présentes dans `figures/`.
+
+**Limite actuelle de reproduction :** les nouveaux notebooks appellent `setup/classification.R`, `setup/comparaison.R` et `setup/prediction.R`, qui ne sont pas présents dans ce checkout. Ils référencent également des modèles RDS et des résultats de classification absents. Ces dépendances devront être ajoutées ou régénérées depuis les scripts d'origine avant de réexécuter la modélisation. Les sorties enregistrées des notebooks restent consultables ; aucun nouveau score de modèle n'a été calculé pendant cette publication.
